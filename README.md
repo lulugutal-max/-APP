@@ -1,0 +1,1 @@
+💰 智慧財務策略分析儀表板 (Cashflow Dashboard Pro)這是一個結合 個人現金流管理、進階財務指標 與 Gemini AI 智能診斷 的全方位財務管理 App。✨ 核心亮點分組現金流結餘：清晰區分「個人生活」、「房地產投資」與「股票投資」三大領域。✨ Gemini AI 智能診斷：一鍵呼叫 AI 顧問，針對你的儲蓄率、負債比等提供具體優化建議。專業財務指標：自動計算總儲蓄率、預備金月數、負債比、生活覆蓋率。雲端同步儲存：透過 Google Firebase 實現數據加密同步，無需手動存檔。🚀 部署說明將 index.html、README.md 與 404.html 上傳至 GitHub 根目錄。至儲存庫 Settings > Pages，選擇 main 分支並點擊 Save。
